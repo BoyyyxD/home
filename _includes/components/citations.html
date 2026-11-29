@@ -5,6 +5,9 @@ Recommended citation: {{ include.citation }}<br />
 <!-- Create the variable so it exists in the event there is no citation -->
 {% assign block = "" %}
 {% if include.paperurl %}
+{% if include.pdfviewerurl %}
+{% capture block %}{{ block }}<a href="{{ include.pdfviewerurl | relative_url }}">PDF-only view</a> | {% endcapture %}
+{% endif %}
 {% if include.previewurl %}
 {% capture block %}{{ block }}<a href="{{ include.previewurl | relative_url }}#paper-preview">Read Paper</a> | {% endcapture %}
 {% endif %}

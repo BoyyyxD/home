@@ -2,7 +2,8 @@
 title: "How addictive are Short-form Videos? Simulating Users to Study Addiction Risk and Identify Addictive Content"
 collection: publications
 category: manuscripts
-permalink: /publication/short-form-video-addiction/
+permalink: /publications/addiction_work/
+pdfviewerurl: /publications/addiction_work/pdf-only/
 year: 2026
 status: 'Manuscript (2026)'
 excerpt: 'Social media agents simulate short- and long-form video users to study addiction-related tendencies and identify addictive content.'

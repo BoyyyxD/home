@@ -52,12 +52,13 @@ layout: default
         {% include /components/citations.html
             citation=page.citation
             paperurl=page.paperurl
+            pdfviewerurl=page.pdfviewerurl
             slidesurl=page.slidesurl
             bibtexurl=page.bibtexurl
         %}         
 
         {% if page.collection == 'publications' and page.paperurl %}
-          {% include components/pdf-preview.html paperurl=page.paperurl title=page.title %}
+          {% include components/pdf-preview.html paperurl=page.paperurl title=page.title pdfviewerurl=page.pdfviewerurl %}
         {% endif %}
 
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}

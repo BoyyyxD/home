@@ -6,6 +6,9 @@
   {% endif %}
   <section class="paper-preview" aria-labelledby="paper-preview">
     <h2 id="paper-preview">Read the paper</h2>
+    {% if include.pdfviewerurl %}
+      <p><a href="{{ include.pdfviewerurl | relative_url }}" target="_blank" rel="noopener">Open PDF-only view</a></p>
+    {% endif %}
     <p><a href="{{ preview_href | escape }}" target="_blank" rel="noopener">Open PDF in a new tab</a>. If the preview is unavailable on your device, use this link or download the paper above.</p>
     <iframe
       class="paper-preview__frame"

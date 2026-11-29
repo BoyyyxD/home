@@ -12,6 +12,15 @@ Personal academic website: [boyyyxd.github.io/personal_page](https://boyyyxd.git
 
 Use `relative_url` for local links so they work under `/personal_page`.
 
+Publication routes are `/publications/chief/` and `/publications/addiction_work/`.
+Each paper has a `/pdf-only/` reader; the original PDF remains available for download.
+
+GitHub Pages adds the repository name to project-site URLs. Renaming the repo to
+`home` would give `/home/publications/`, rather than root-level `/publications/`.
+A custom domain or a user-site repo named `<username>.github.io` allows root-level
+paths. Keep `baseurl` aligned with the hosting setup; changing it alone does not
+move the deployed site. The deployment workflow uses GitHub's reported base path.
+
 ## Preview locally
 
 With Ruby and Bundler installed:
