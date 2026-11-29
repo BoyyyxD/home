@@ -14,7 +14,6 @@ Use `relative_url` for local links so they work under `/personal_page`.
 
 Publication routes are `/publications/chief/` and `/publications/addiction_work/`.
 Each paper has a `/pdf-only/` reader; the original PDF remains available for download.
-The previous `/publication/.../` links redirect to the new paper pages.
 
 GitHub Pages adds the repository name to project-site URLs. Renaming the repo to
 `home` would give `/home/publications/`, rather than root-level `/publications/`.

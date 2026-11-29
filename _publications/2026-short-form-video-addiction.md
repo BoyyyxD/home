@@ -3,8 +3,6 @@ title: "How addictive are Short-form Videos? Simulating Users to Study Addiction
 collection: publications
 category: manuscripts
 permalink: /publications/addiction_work/
-redirect_from:
-  - /publication/short-form-video-addiction/
 pdfviewerurl: /publications/addiction_work/pdf-only/
 year: 2026
 status: 'Manuscript (2026)'
