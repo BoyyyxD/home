@@ -3,7 +3,7 @@
   <div class="home-section__body">
     {% for work in site.data.home.current_work %}
       <article class="home-work">
-        <h3>{{ work.organization }}</h3>
+        <h3><i class="{{ work.icon }} fa-fw home-heading-icon" aria-hidden="true"></i> {{ work.organization }}</h3>
         <p class="home-meta">{{ work.role }}</p>
         <p>{{ work.description }}</p>
       </article>

@@ -13,12 +13,16 @@
         {% else %}
           <div class="home-photo__placeholder" aria-hidden="true"><span>Berry</span></div>
         {% endif %}
-        <figcaption>{{ personal.snail.photo_caption }}</figcaption>
+        {% if personal.snail.photo_caption %}<figcaption>{{ personal.snail.photo_caption }}</figcaption>{% endif %}
       </figure>
     </div>
     <div class="home-nickname">
       <h3>{{ personal.nickname.title }}</h3>
       <p>{{ personal.nickname.story }}</p>
+    </div>
+    <div class="home-personal-note">
+      <h3><i class="fas fa-spider fa-fw home-heading-icon" aria-hidden="true"></i> {{ personal.spiderman.title }}</h3>
+      <p>{{ personal.spiderman.story }}</p>
     </div>
   </div>
 </section>

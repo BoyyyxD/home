@@ -7,7 +7,11 @@
       <summary>{{ intro.caster_prompt }}</summary>
       <p class="home-name-joke__shout">{{ intro.caster_name }}</p>
     </details>
-    <p class="home-intro__interests">{{ intro.interests }}</p>
+    <p class="home-intro__motivation">{{ intro.motivation }}</p>
+    <h2 class="home-interest-label">Research interests</h2>
+    <ul class="home-interests">
+      {% for interest in intro.interests %}<li>{{ interest }}</li>{% endfor %}
+    </ul>
   </div>
   <div class="home-profile">
     <figure class="home-photo home-photo--portrait">
@@ -16,13 +20,13 @@
       {% else %}
         <div class="home-photo__placeholder" aria-hidden="true"><span>DS</span></div>
       {% endif %}
-      <figcaption>{{ intro.photo_caption }}</figcaption>
+      {% if intro.photo_caption %}<figcaption>{{ intro.photo_caption }}</figcaption>{% endif %}
     </figure>
     <div class="home-links">
-      <a href="mailto:{{ site.author.email }}">Email</a>
-      <a href="{{ '/cv/' | relative_url }}">CV</a>
-      <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
-      <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+      <a href="mailto:{{ site.author.email }}"><i class="fas fa-envelope fa-fw" aria-hidden="true"></i> Email</a>
+      <a href="{{ '/cv/' | relative_url }}"><i class="fas fa-file-lines fa-fw" aria-hidden="true"></i> CV</a>
+      <a href="{{ site.author.googlescholar | escape }}"><i class="ai ai-google-scholar ai-fw" aria-hidden="true"></i> Google Scholar</a>
+      <a href="https://github.com/{{ site.author.github }}"><i class="fab fa-github fa-fw" aria-hidden="true"></i> GitHub</a>
     </div>
   </div>
 </header>
