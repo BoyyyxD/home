@@ -1,0 +1,24 @@
+{% assign personal = site.data.home.personal %}
+<section class="home-section" aria-labelledby="off-the-clock">
+  <h2 id="off-the-clock">Off the clock</h2>
+  <div class="home-section__body">
+    <div class="home-snail">
+      <div>
+        <h3>{{ personal.snail.title }}</h3>
+        <p>{{ personal.snail.story }}</p>
+      </div>
+      <figure class="home-photo home-photo--berry">
+        {% if personal.snail.photo %}
+          <img src="{{ personal.snail.photo | relative_url }}" alt="{{ personal.snail.photo_alt | escape }}" width="400" height="400" loading="lazy">
+        {% else %}
+          <div class="home-photo__placeholder" aria-hidden="true"><span>Berry</span></div>
+        {% endif %}
+        <figcaption>{{ personal.snail.photo_caption }}</figcaption>
+      </figure>
+    </div>
+    <div class="home-nickname">
+      <h3>{{ personal.nickname.title }}</h3>
+      <p>{{ personal.nickname.story }}</p>
+    </div>
+  </div>
+</section>

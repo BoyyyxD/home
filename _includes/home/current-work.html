@@ -1,0 +1,13 @@
+<section class="home-section" aria-labelledby="now">
+  <h2 id="now">Right now</h2>
+  <div class="home-section__body">
+    {% for work in site.data.home.current_work %}
+      <article class="home-work">
+        <h3>{{ work.organization }}</h3>
+        <p class="home-meta">{{ work.role }}</p>
+        <p>{{ work.description }}</p>
+      </article>
+    {% endfor %}
+    <a href="{{ '/cv/' | relative_url }}">More in my CV</a>
+  </div>
+</section>

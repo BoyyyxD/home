@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "air" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Your Name"
+title                    : "Denis Savytski"
 title_separator          : "-"
-name                     : &name "Your Name"
-description              : &description "Human-centered AI, multimodal AI, and agentic systems. Research by Your Name at UC Davis."
+name                     : &name "Denis Savytski"
+description              : &description "Human-centered AI, model personalization, and agentic systems. Research by Denis Savytski at UC Davis."
 url                      : "https://boyyyxd.github.io"# The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "/home" # the subpath of your site, e.g. "/blog"
@@ -22,9 +22,9 @@ repository               : "BoyyyxD/home"
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
-  avatar           : "profile.png"
-  name             : "Your Name"
-  bio              : "Human-centered AI, multimodal AI, and agentic systems"
+  avatar           : # Add a portrait filename when ready.
+  name             : "Denis Savytski"
+  bio              : "Human-centered AI, model personalization, and agentic systems"
   employer         : "UC Davis"
   uri              : "https://boyyyxd.github.io/home/"
   email            : "dsavytski@ucdavis.edu"
@@ -90,7 +90,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : profile.png   # Social media default site image (lives in /images/)
+og_image                 :   # Social media default site image (lives in /images/)
 og_description           :  # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
