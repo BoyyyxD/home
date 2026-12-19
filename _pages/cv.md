@@ -15,7 +15,7 @@ Dean’s Honor List, 2024–2026
 
 ## Research experience
 
-**Research Collaborator, UC Davis, Computer Science** · January 2026 – present<br>
+**Research Assistant, UC Davis, Computer Science** · January 2026 – present<br>
 Advisor: Professor Zhe Zhao. Research on social media agents, short-form video addiction, and creator-directed video generation.
 
 **Undergraduate Research Assistant, UC Davis, Computer Science** · April 2024 – January 2026<br>

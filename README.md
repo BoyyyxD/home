@@ -5,7 +5,11 @@ Personal academic website: [boyyyxd.github.io/home](https://boyyyxd.github.io/ho
 ## Update content
 
 - `_config.yml`: profile, contact links, site settings, and theme.
-- `_pages/about.md` and `_pages/cv.md`: biography and CV.
+- `_data/home.yml`: homepage copy, roles, personal stories, and photo paths.
+- `_data/research.yml` and `_pages/research.html`: the separate research page.
+- `_layouts/home.html` and `_includes/home/`: independent homepage sections.
+- `_sass/layout/_home.scss`: responsive homepage styling.
+- `_pages/about.md` and `_pages/cv.md`: homepage settings and CV.
 - `_publications/`: publication entries; put downloadable PDFs in `files/`.
 - `_data/navigation.yml`: navigation. Blog and Guide links are commented out; template examples are excluded from the build in `_config.yml`.
 - `_sass/theme/_air_light.scss` and `_air_dark.scss`: blue and slate colors.

@@ -1,0 +1,37 @@
+# Homepage copy. Each section has its own include under _includes/home/.
+intro:
+  greeting: "Hi, I’m"
+  name: "Denis Savytski."
+  interests: "I’m interested in human–AI interaction, model personalization, and agentic systems."
+  caster_prompt: "Or, a little louder…"
+  caster_name: "DEEEEEEEEEEEEEEEEEEEEEEEEEEEEEENIS!"
+  # Add a repo-relative image path when a portrait is ready, e.g. /images/denis.jpg.
+  photo:
+  photo_alt: "Denis Savytski"
+  photo_caption: "A photo of me, eventually."
+
+current_work:
+  - organization: "Amazon Web Services"
+    role: "Software Development Engineer"
+    description: "I work on disaster recovery for distributed systems in AWS Backup, and help with AI coding agents."
+  - organization: "UC Davis"
+    role: "Research Assistant · with Professor Zhe Zhao"
+    description: "I work on human–AI co-creation, user simulation, and short-form video addiction, while learning new things along the way."
+
+education:
+  institution: "UC Davis"
+  year: "2026"
+  degrees: "B.S. Computer Science · B.S. Statistics (Machine Learning Track)"
+
+personal:
+  snail:
+    title: "An unexpected roommate"
+    story: "I have a pet snail named Berry. I found him while eating strawberries from Whole Foods."
+    # Add /images/berry.jpg here when Berry is ready for his close-up.
+    photo:
+    photo_alt: "Berry, my pet snail"
+    photo_caption: "Berry’s photo goes here."
+  nickname:
+    title: "Why “BoyyyxD”?"
+    story: "It’s been my nickname since I was about 12. A reminder to stay curious, try new things, and have fun. I’d like to keep a bit of that childish spark."
+

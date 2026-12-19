@@ -1,0 +1,8 @@
+{% assign education = site.data.home.education %}
+<section class="home-section" aria-labelledby="education">
+  <h2 id="education">Education</h2>
+  <div class="home-section__body">
+    <h3>{{ education.institution }} <span class="home-meta">· {{ education.year }}</span></h3>
+    <p>{{ education.degrees }}</p>
+  </div>
+</section>

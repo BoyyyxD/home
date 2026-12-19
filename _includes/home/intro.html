@@ -1,0 +1,28 @@
+{% assign intro = site.data.home.intro %}
+<header class="home-intro">
+  <div class="home-intro__copy">
+    <p class="home-eyebrow">{{ intro.greeting }}</p>
+    <h1>{{ intro.name }}</h1>
+    <details class="home-name-joke">
+      <summary>{{ intro.caster_prompt }}</summary>
+      <p class="home-name-joke__shout">{{ intro.caster_name }}</p>
+    </details>
+    <p class="home-intro__interests">{{ intro.interests }}</p>
+  </div>
+  <div class="home-profile">
+    <figure class="home-photo home-photo--portrait">
+      {% if intro.photo %}
+        <img src="{{ intro.photo | relative_url }}" alt="{{ intro.photo_alt | escape }}" width="600" height="720">
+      {% else %}
+        <div class="home-photo__placeholder" aria-hidden="true"><span>DS</span></div>
+      {% endif %}
+      <figcaption>{{ intro.photo_caption }}</figcaption>
+    </figure>
+    <div class="home-links">
+      <a href="mailto:{{ site.author.email }}">Email</a>
+      <a href="{{ '/cv/' | relative_url }}">CV</a>
+      <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>
+      <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+    </div>
+  </div>
+</header>
