@@ -7,6 +7,7 @@ pdfviewerurl: /publications/addiction_work/pdf-only/
 year: 2026
 status: 'Under review at The Web Conference'
 excerpt: 'Social media agents simulate short- and long-form video users to study addiction-related tendencies and identify addictive content.'
+authors: 'Denis Savytski, Stefan Shakeri, Alexandr Volkov, Justin Vaziri, and Zhe Zhao'
 citation: 'Denis Savytski, Stefan Shakeri, Alexandr Volkov, Justin Vaziri, and Zhe Zhao. (2026). “How addictive are Short-form Videos? Simulating Users to Study Addiction Risk and Identify Addictive Content.” Manuscript under review at The Web Conference.'
 paperurl: '/files/short-form-video-addiction.pdf'
 arxiv_timeline: true

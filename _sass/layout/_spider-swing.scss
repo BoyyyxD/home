@@ -1,0 +1,31 @@
+#main.home-page .spider-trigger {
+  margin-top: .75rem;
+  padding: .45rem .8rem;
+  border: 1px solid var(--global-border-color);
+  border-radius: 4px;
+  background: var(--global-footer-bg-color);
+  color: var(--global-link-color);
+  font: inherit;
+  font-size: .875rem;
+  cursor: pointer;
+
+  &:hover { border-color: var(--global-link-color); }
+  &:focus-visible { outline: 2px solid var(--global-link-color); outline-offset: 3px; }
+  &:disabled { cursor: default; opacity: .65; }
+}
+
+.spider-swing {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  overflow: hidden;
+  pointer-events: none;
+  contain: strict;
+
+  &[hidden] { display: none; }
+  &__stage { display: block; width: 100%; height: 100%; }
+  &__web-outline { stroke: #475569; stroke-width: 3.5; opacity: .55; }
+  &__web { stroke: #fff; stroke-width: 1.4; }
+  &__bubble text { fill: #172033; font: 700 12px $global-font-family; }
+  &--still .spider-swing__web, &--still .spider-swing__web-outline { display: none; }
+}

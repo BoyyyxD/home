@@ -1,0 +1,31 @@
+<div class="spider-swing" data-spider-scene hidden aria-hidden="true">
+  <svg class="spider-swing__stage" xmlns="http://www.w3.org/2000/svg" data-spider-stage>
+    {% for hand in (1..2) %}
+    <g data-spider-rope>
+      <line class="spider-swing__web-outline" />
+      <line class="spider-swing__web" />
+    </g>
+    {% endfor %}
+    <g data-spider-actor fill="none" stroke="#172033" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-11 111 Q-25 118 -30 130 L-38 139 M11 111 Q23 119 29 130 L39 137" stroke="#2258aa" stroke-width="14"/>
+      <path d="M-35 136 L-43 145 L-54 143 M37 134 L45 144 L56 141" stroke="#d62e40" stroke-width="11"/>
+      <path d="M-42 142 L-50 142 M44 141 L52 140" stroke="#172033" stroke-width="1.5"/>
+      <g data-hand="left"><path d="M0 0 Q-26 -9 -32 -64" stroke="#d62e40" stroke-width="13"/><path d="M-30 -58 L-35 -64 M-30 -58 L-27 -67" stroke="#172033" stroke-width="1.5"/><circle cx="-32" cy="-64" r="6" fill="#d62e40"/></g>
+      <g data-hand="right"><path d="M0 0 Q26 -9 32 -64" stroke="#d62e40" stroke-width="13"/><path d="M30 -58 L35 -64 M30 -58 L27 -67" stroke="#172033" stroke-width="1.5"/><circle cx="32" cy="-64" r="6" fill="#d62e40"/></g>
+      <path d="M-18 63 Q0 55 18 63 L17 106 Q0 120 -17 106 Z" fill="#2258aa"/>
+      <path d="M-14 63 Q0 58 14 63 L13 98 Q0 106 -13 98 Z" fill="#d62e40"/>
+      <path d="M-14 65 L-17 96 M14 65 L17 96 M-13 102 Q0 114 13 102" stroke="#172033" stroke-width="1.5"/>
+      <path d="M-12 70 L-4 73 M12 70 L4 73 M-11 78 L-4 78 M11 78 L4 78 M-11 88 L-4 88 M11 88 L4 88" stroke="#902637" stroke-width="1"/>
+      <path d="M0 65 L0 94 M-7 78 L7 78 M-6 86 L6 86 M-7 75 L-12 71 M7 75 L12 71 M-7 82 L-13 86 M7 82 L13 86" stroke="#172033" stroke-width="1.4"/>
+      <g data-spider-head>
+        <path d="M-21 38 Q-22 16 -3 14 Q16 12 21 34 Q24 53 9 61 Q-3 68 -16 57 Q-22 50 -21 38Z" fill="#d62e40"/>
+        <path d="M0 15 L0 60 M-14 23 Q0 31 14 22 M-20 36 Q0 44 20 35 M-18 49 Q0 54 18 48 M-12 57 L-16 29 M12 57 L16 29 M-9 61 L-8 19 M9 61 L8 19" stroke="#952537" stroke-width="1.15"/>
+        <g data-spider-eyes><path d="M-18 30 Q-11 31 -2 37 Q-4 49 -13 46 Q-18 43 -18 30Z M18 30 Q11 31 2 37 Q4 49 13 46 Q18 43 18 30Z" fill="#f9fcff" stroke-width="3"/></g>
+      </g>
+    </g>
+    <g class="spider-swing__bubble" data-spider-bubble>
+      <path data-spider-bubble-outline d="M-48-34 H48 V-6 H8 L0 4 L-5-6 H-48 Z" fill="#fff" stroke="#172033" stroke-width="2" />
+      <text text-anchor="middle" data-spider-caption>what’s up</text>
+    </g>
+  </svg>
+</div>

@@ -9,6 +9,7 @@ Personal academic website: [boyyyxd.github.io/home](https://boyyyxd.github.io/ho
 - `_data/research.yml` and `_pages/publications.html`: the combined research and publications page.
 - `_layouts/home.html` and `_includes/home/`: independent homepage sections.
 - `_sass/layout/_home.scss`: responsive homepage styling.
+- `assets/js/home-spider.js` and `_includes/home/spider-swing.html`: two Spider-Man cameos, a hello after six seconds and a separate visit when the superhero section scrolls into view.
 - `_pages/about.md`: homepage settings.
 - `files/denis-savytski-cv.pdf`: CV; navigation and homepage links open the PDF directly.
 - `_publications/`: publication entries; put downloadable PDFs in `files/`.

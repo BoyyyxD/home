@@ -5,38 +5,34 @@ permalink: /publications/
 author_profile: true
 ---
 
-<h2>Overview</h2>
-<p>{{ site.data.research.overview }}</p>
+<div class="research">
+  <section>
+    <h2>Research focus</h2>
+    <p>{{ site.data.research.overview }}</p>
+    <p>{{ site.data.research.current_work }}</p>
+  </section>
 
-<h2>Current work</h2>
-<p>{{ site.data.research.current_work }}</p>
+  {% if site.data.research.presentations.size > 0 %}
+    <section>
+      <h2>Talks and presentations</h2>
+      {% for talk in site.data.research.presentations %}
+        <article>
+          <h3>{{ talk.title | escape }}</h3>
+          <p>{{ talk.format | escape }} · {{ talk.venue | escape }}</p>
+        </article>
+      {% endfor %}
+    </section>
+  {% endif %}
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
+  {% for category in site.publication_category %}
+    {% assign papers = site.publications | where: "category", category[0] | reverse %}
+    {% if papers.size > 0 %}
+      <section>
+        <h2>{{ category[1].title }}</h2>
+        {% for paper in papers %}
+          {% include components/publication-entry.html paper=paper %}
+        {% endfor %}
+      </section>
+    {% endif %}
   {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+</div>

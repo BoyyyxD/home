@@ -1,0 +1,11 @@
+<article>
+  <h3><a href="{{ include.paper.url | relative_url }}">{{ include.paper.title | escape }}</a></h3>
+  <p>{{ include.paper.authors | escape }}</p>
+  <p>
+    <em>{{ include.paper.status | default: include.paper.venue | escape }}</em>
+    {% if include.paper.year %} · {{ include.paper.year }}{% endif %}
+    {% if include.paper.pdfviewerurl %}
+      · <a href="{{ include.paper.pdfviewerurl | relative_url }}" aria-label="PDF of {{ include.paper.title | escape }}">PDF</a>
+    {% endif %}
+  </p>
+</article>
