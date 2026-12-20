@@ -1,23 +1,3 @@
-# Research-page copy.
-introduction:
-  - "An AI system can be very good at getting our attention or winning our approval while still working against our interests. As agents gain more freedom to act on our behalf, that gap matters even more."
-  - "I’m interested in systems that infer what a particular person wants, act on that understanding, and adapt as their goals change. I work through applications where the gap between a measurable proxy and a person’s goal becomes concrete."
-projects:
-  - title: "Short-form video addiction"
-    status: "Under review at The Web Conference"
-    description: "What happens when keeping people watching becomes the goal? I built social media agents to study addiction-related tendencies across 5,000 simulated users, then moved the analysis from users to the videos themselves."
-    detail: "A classifier trained using 500 manually annotated videos achieved 0.807 ROC-AUC; I applied it to 10,000 YouTube Shorts to study patterns in addiction-related content."
-    url: /publications/addiction_work/
-    link_label: "Read the paper"
-  - title: "CHIEF: helping creators realize their vision"
-    status: "Human-AI Co-Creativity workshop · ICML 2026"
-    description: "Realistic video is not necessarily the film a creator wants to make. CHIEF combines feedback from simulated audiences with the creator’s own direction to guide iterative video refinement."
-    detail: "High-school students with no prior filmmaking experience used it to make a 10-minute film. A live audience rated the refined version 4.1/5, compared with 2.4/5 for the unrefined baseline."
-    url: /publications/chief/
-    link_label: "Explore CHIEF"
-directions:
-  - title: "Understanding someone beyond what we’ve observed"
-    description: "I’m developing compositional user representations: combining partial similarities in people’s goals, behavior, and expertise, then refining those representations as an agent learns what makes an individual different."
-  - title: "Knowing when to question the next request"
-    description: "Following every instruction can still lead someone away from their goal. I’m investigating how agents can notice that drift and suggest a better direction, rather than keep patching the same underlying problem."
-
+# Copy for the combined research and publications page.
+overview: "I study how AI systems can understand people’s goals instead of optimizing proxies such as engagement or approval. My projects include creator-directed video generation with CHIEF and using social media agents to study short-form video addiction."
+current_work: "I’m exploring compositional user representations for model personalization, and how agents can recognize when following individual instructions starts to take someone away from their original goal."

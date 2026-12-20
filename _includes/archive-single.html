@@ -54,6 +54,10 @@
     <div class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}<p><strong><a href="{{ base_path }}{{ post.url }}" rel="permalink">Read more</a></strong></p></div>
     {% endif %}
     
+    {% if post.arxiv_timeline %}
+      <p><a href="{{ post.url | relative_url }}#arxiv-timeline">arXiv submission timeline</a></p>
+    {% endif %}
+
     {% include /components/citations.html
         citation=post.citation
         paperurl=post.paperurl
