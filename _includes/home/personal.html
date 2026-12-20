@@ -19,9 +19,11 @@
         <h3>{{ personal.nickname.title }}</h3>
         <p>{{ personal.nickname.story }}</p>
       </div>
-      <div class="home-personal-note">
+      <div class="home-personal-note" id="spider-man-batman" data-spider-section>
         <h3>{{ personal.spiderman.title }}</h3>
         <p>{{ personal.spiderman.story }}</p>
+        <button class="spider-trigger" type="button" data-spider-trigger hidden>Send in Spider-Man</button>
+        <span class="sr-only" data-spider-status role="status" aria-live="polite"></span>
       </div>
     </div>
   </div>
