@@ -2,7 +2,7 @@
 intro:
   greeting: "Hi, I’m"
   name: "Denis Savytski"
-  bio_placeholder: "Short bio placeholder: who I am, what I’m working on now, and a little about how I got here."
+  bio: "I love doing research, overanalyzing movies & books, and occasionally thinking very, very hard about a question nobody asked."
   motivation_label: "Research focus"
   motivation: "AI systems are often optimized for measurable proxies, such as engagement or approval, that can work against people’s interests and even harm them. Social media shows this clearly: engagement-driven recommendations can keep people scrolling against their own wish to stop. I want to work in the opposite direction: understanding people better and developing methods and models that serve their interests, help them achieve their goals, and adapt as those goals change."
   interests:

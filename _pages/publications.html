@@ -8,8 +8,22 @@ author_profile: true
 <div class="research">
   <section>
     <h2>Research focus</h2>
-    <p>{{ site.data.research.overview }}</p>
+    <p>{{ site.data.home.intro.motivation }}</p>
+    <p><strong>Research interests</strong> · {{ site.data.home.intro.interests | join: " · " }}</p>
     <p>{{ site.data.research.current_work }}</p>
+  </section>
+
+  <section>
+    <h2>Research experience</h2>
+    {% for role in site.data.research.experience %}
+      <article>
+        <header class="research-heading">
+          <h3>{{ role.lab | escape }}</h3>
+          <span>{{ role.dates | escape }}</span>
+        </header>
+        <p>{{ role.description | escape }}</p>
+      </article>
+    {% endfor %}
   </section>
 
   {% if site.data.research.presentations.size > 0 %}
@@ -17,8 +31,19 @@ author_profile: true
       <h2>Talks and presentations</h2>
       {% for talk in site.data.research.presentations %}
         <article>
-          <h3>{{ talk.title | escape }}</h3>
-          <p>{{ talk.format | escape }} · {{ talk.venue | escape }}</p>
+          <header class="research-heading">
+            <h3>{{ talk.title | escape }}</h3>
+            <span>{{ talk.date | escape }}</span>
+          </header>
+          <p>
+            {{ talk.description | escape }}
+            {% for resource in talk.links %}
+              {% assign href = resource.url %}
+              {% assign first = href | slice: 0 %}
+              {% if first == '/' %}{% assign href = href | relative_url %}{% endif %}
+              <a href="{{ href | escape }}">{{ resource.label | escape }}</a>{% unless forloop.last %} · {% endunless %}
+            {% endfor %}
+          </p>
         </article>
       {% endfor %}
     </section>

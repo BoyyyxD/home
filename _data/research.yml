@@ -1,12 +1,43 @@
-overview: >-
-  A recommendation system can keep someone scrolling long after they’ve decided to stop.
-  If the system measures success by engagement, it counts those extra minutes as a win.
-  I study how AI systems can recognize what a person wants to accomplish and help them get there, even as their goals change.
 current_work: >-
-  I’m developing models that combine what they know about a person’s goals, habits, and expertise to predict what they might need in a new situation.
-  I’m also studying how agents can tell when following each request takes someone further from their goal.
-  When should a coding assistant stop patching errors and suggest rethinking the design?
+  Most of my research on these questions has been in Professor Zhe Zhao’s lab at UC Davis,
+  where I lead projects on model personalization and how agents can tell when they’re
+  drifting away from a user’s goals. I think building AI that helps people achieve those
+  goals will take a deeper understanding of how we design and train models. I’m exploring
+  model architectures, training methods, reinforcement learning, and multimodal learning,
+  and I’d love to collaborate on projects that approach these questions from any of those
+  angles or introduce me to a new one.
+experience:
+  - lab: "Professor Xin Liu’s lab · UC Davis"
+    dates: "April 2024 – January 2026"
+    description: >-
+      I started as an undergraduate research assistant, working on Alzheimer’s disease classification
+      from EEG recordings and forecasting almond yields using weather and satellite data.
+      I also studied how coding agents adapt when tools they expect to use are missing.
+  - lab: "Professor Zhe Zhao’s lab · UC Davis"
+    dates: "January 2026 – present"
+    description: >-
+      I took on more responsibility here, leading the projects behind the two papers below.
+      I built CHIEF to help filmmakers refine their work using feedback from simulated audiences.
+      I then used simulated viewers to study short-form video addiction and identify video
+      features associated with addiction risk. I’m now exploring how to combine what we learn
+      from different people to personalize a model for one person.
 presentations:
-  - title: "Using simulated audience feedback to refine AI-generated video with CHIEF"
-    format: "Short talk and poster"
-    venue: "Workshop on Human-AI Co-Creativity, ICML 2026"
+  - title: "Google · Invited online team talk"
+    date: "September 2026"
+    description: >-
+      Presented methods for studying short-form video addiction through social media agents,
+      from simulating users and adapting psychological measures to identifying addiction-related
+      characteristics in individual videos.
+    links:
+      - label: Slides
+        url: /files/short-form-video-addiction-slides.pdf
+  - title: "Workshop on Human-AI Co-Creativity · ICML 2026"
+    date: "July 11, 2026 · Seoul, South Korea"
+    description: >-
+      Lightning talk and poster presentation of CHIEF, enabling creator-directed video refinement
+      through simulated audience feedback and natural-language editing.
+    links:
+      - label: Workshop entry
+        url: https://genaicreativity.org/icml2026/
+      - label: Poster
+        url: https://genaicreativity.org/icml2026/files/38/38_poster.pdf
