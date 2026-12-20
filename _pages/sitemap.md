@@ -6,9 +6,8 @@ author_profile: true
 ---
 
 - [About]({{ '/' | relative_url }})
-- [Research]({{ '/research/' | relative_url }})
-- [Publications]({{ '/publications/' | relative_url }})
-- [CV]({{ '/cv/' | relative_url }})
+- [Research & publications]({{ '/publications/' | relative_url }})
+- [CV (PDF)]({{ '/files/denis-savytski-cv.pdf' | relative_url }})
 
 ## Papers
 

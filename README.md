@@ -6,11 +6,13 @@ Personal academic website: [boyyyxd.github.io/home](https://boyyyxd.github.io/ho
 
 - `_config.yml`: profile, contact links, site settings, and theme.
 - `_data/home.yml`: homepage copy, roles, personal stories, and photo paths.
-- `_data/research.yml` and `_pages/research.html`: the separate research page.
+- `_data/research.yml` and `_pages/publications.html`: the combined research and publications page.
 - `_layouts/home.html` and `_includes/home/`: independent homepage sections.
 - `_sass/layout/_home.scss`: responsive homepage styling.
-- `_pages/about.md` and `_pages/cv.md`: homepage settings and CV.
+- `_pages/about.md`: homepage settings.
+- `files/denis-savytski-cv.pdf`: CV; navigation and homepage links open the PDF directly.
 - `_publications/`: publication entries; put downloadable PDFs in `files/`.
+- `_data/addiction_arxiv.yml`: the addiction paper’s arXiv submission timeline.
 - `_data/navigation.yml`: navigation. Blog and Guide links are commented out; template examples are excluded from the build in `_config.yml`.
 - `_sass/theme/_air_light.scss` and `_air_dark.scss`: blue and slate colors.
 

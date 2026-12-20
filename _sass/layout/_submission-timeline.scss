@@ -1,0 +1,58 @@
+.submission-timeline {
+  margin-top: 2rem;
+  scroll-margin-top: 5rem;
+
+  &__events {
+    list-style: none;
+    margin: 1.5rem 0;
+    padding: 0;
+  }
+
+  &__event {
+    position: relative;
+    margin: 0;
+    padding: 0 0 1.5rem 1.75rem;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: .35rem;
+      left: 0;
+      width: .7rem;
+      height: .7rem;
+      border: 2px solid var(--global-link-color);
+      border-radius: 50%;
+      background: var(--global-bg-color);
+      z-index: 1;
+    }
+
+    &:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      top: .7rem;
+      bottom: -.7rem;
+      left: .3rem;
+      width: 2px;
+      background: var(--global-border-color);
+    }
+
+    &:last-child {
+      padding-bottom: 0;
+      &::before { background: var(--global-link-color); }
+      .submission-timeline__date { color: var(--global-link-color); }
+    }
+  }
+
+  .submission-timeline__date {
+    margin: 0;
+    color: var(--global-text-color-light);
+    font-size: .875rem;
+    font-weight: 600;
+    line-height: 1.6;
+  }
+
+  .submission-timeline__description {
+    margin: .35rem 0 0;
+    overflow-wrap: anywhere;
+  }
+}

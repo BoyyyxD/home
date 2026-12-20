@@ -3,11 +3,16 @@
   <div class="home-section__body">
     {% for work in site.data.home.current_work %}
       <article class="home-work">
-        <h3><i class="{{ work.icon }} fa-fw home-heading-icon" aria-hidden="true"></i> {{ work.organization }}</h3>
-        <p class="home-meta">{{ work.role }}</p>
-        <p>{{ work.description }}</p>
+        <div class="home-institution-header">
+          {% if work.logo %}<img class="home-institution-logo" src="{{ work.logo | relative_url }}" alt="" width="44" height="44" aria-hidden="true">{% else %}<i class="{{ work.icon }} fa-fw home-heading-icon" aria-hidden="true"></i>{% endif %}
+          <div>
+            <h3>{{ work.organization }}</h3>
+            <p class="home-meta">{{ work.role }}</p>
+          </div>
+        </div>
+        <p>{{ work.description }}{% if work.url %} <a href="{{ work.url | relative_url }}">{{ work.link_label }}</a>{% endif %}</p>
       </article>
     {% endfor %}
-    <a href="{{ '/cv/' | relative_url }}">More in my CV</a>
+    <a href="{{ '/files/denis-savytski-cv.pdf' | relative_url }}">More in my CV</a>
   </div>
 </section>

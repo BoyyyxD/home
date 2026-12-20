@@ -3,14 +3,11 @@ main:
   - title: "About"
     url: /
 
-  - title: "Research"
-    url: /research/
-
-  - title: "Publications"
+  - title: "Research & publications"
     url: /publications/
 
   - title: "CV"
-    url: /cv/
+    url: /files/denis-savytski-cv.pdf
 
   # - title: "Blog Posts"
   #   url: /year-archive/

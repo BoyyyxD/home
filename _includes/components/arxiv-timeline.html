@@ -1,0 +1,13 @@
+{% assign timeline = site.data.addiction_arxiv %}
+<section class="submission-timeline" aria-labelledby="arxiv-timeline">
+  <h2 id="arxiv-timeline">arXiv submission timeline</h2>
+  <p>{{ timeline.summary }}</p>
+  <ol class="submission-timeline__events" role="list">
+    {% for event in timeline.events %}
+      <li class="submission-timeline__event">
+        <p class="submission-timeline__date">{% if event.datetime %}<time datetime="{{ event.datetime }}">{{ event.date }}</time>{% else %}{{ event.date }}{% endif %}</p>
+        <p class="submission-timeline__description">{{ event.description }}</p>
+      </li>
+    {% endfor %}
+  </ol>
+</section>

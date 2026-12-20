@@ -2,7 +2,9 @@
 intro:
   greeting: "Hi, I’m"
   name: "Denis Savytski"
-  motivation: "AI systems are often optimized for measurable proxies, such as engagement or approval, that do not necessarily reflect what people want and can even harm them. I want to research how models can understand people’s goals, help them achieve those goals, and adapt as their goals change."
+  bio_placeholder: "Short bio placeholder: who I am, what I’m working on now, and a little about how I got here."
+  motivation_label: "Research focus"
+  motivation: "AI systems are often optimized for measurable proxies, such as engagement or approval, that can work against people’s interests and even harm them. Social media shows this clearly: engagement-driven recommendations can keep people scrolling against their own wish to stop. I want to work in the opposite direction: understanding people better and developing methods and models that serve their interests, help them achieve their goals, and adapt as those goals change."
   interests:
     - "Human–AI interaction"
     - "Model personalization"
@@ -11,27 +13,31 @@ intro:
   caster_name: "DEEEEEEEEEEEEEEEEEEEEEEEEEEEEEENIS!"
   photo: /images/denis.jpg
   photo_alt: "Denis Savytski"
-  photo_caption: "ICML 2026"
+  photo_caption: "My first conference, first poster! ICML 2026."
 
 current_work:
-  - organization: "UC Davis"
+  - organization: "University of California, Davis"
+    logo: /images/uc-davis-seal.svg
     icon: "fas fa-building-columns"
-    role: "Research Assistant · with Professor Zhe Zhao"
-    description: "I’m exploring human–AI co-creation, model personalization, user simulation, and short-form video addiction."
+    role: "Research Assistant"
+    description: "I lead projects in Professor Zhe Zhao’s lab on human–AI co-creation, model personalization, user simulation, and short-form video addiction. I’m now developing compositional user models and studying how to detect when agents drift away from a user’s goals."
+    url: /publications/
+    link_label: "More about my research and publications"
   - organization: "Amazon Web Services"
     icon: "fab fa-aws"
     role: "Software Development Engineer"
-    description: "I work on disaster recovery for distributed systems in AWS Backup, and help with AI coding agents."
+    description: "I work on disaster recovery for distributed systems in AWS Backup. I also work closely with my team to improve our agentic coding capabilities."
 
 education:
-  institution: "UC Davis"
-  year: "2026"
-  degrees: "B.S. Computer Science · B.S. Statistics (Machine Learning Track)"
+  institution: "University of California, Davis"
+  logo: /images/uc-davis-seal.svg
+  year: "2022–2026"
+  degrees: "Double major: B.S. Computer Science · B.S. Statistics (Machine Learning Track)"
 
 personal:
   snail:
     title: "An unexpected roommate"
-    story: "I have a pet snail named Berry. I found him while eating strawberries from Whole Foods."
+    story: "I have a pet snail named Berry. He was on one of the strawberries I was supposed to eat from Whole Foods. I kept the cutie xD."
     photo: /images/berry.jpg
     photo_alt: "Berry, my pet snail"
     photo_caption: "Berry, mid-snack."
@@ -39,6 +45,6 @@ personal:
     title: "Why “BoyyyxD”?"
     story: "It’s been my nickname since I was about 12. A reminder to stay curious, try new things, and have fun. I’d like to keep a bit of that childish spark."
   spiderman:
-    title: "Spider-Man"
-    story: "I’m a huge Spider-Man nerd. Somehow, rewatching the latest movie is also my most irrational fear. :D"
+    title: "Spider-Man & Batman"
+    story: "I’m a big Spider-Man and Batman fan, but I’m also very picky and critical of their stories. Somehow, my most irrational fear is rewatching the latest Spider-Man movie. :D"
 
