@@ -1,3 +1,12 @@
-# Copy for the combined research and publications page.
-overview: "I study how AI systems can understand people’s goals instead of optimizing proxies such as engagement or approval. My projects include creator-directed video generation with CHIEF and using social media agents to study short-form video addiction."
-current_work: "I’m exploring compositional user representations for model personalization, and how agents can recognize when following individual instructions starts to take someone away from their original goal."
+overview: >-
+  A recommendation system can keep someone scrolling long after they’ve decided to stop.
+  If the system measures success by engagement, it counts those extra minutes as a win.
+  I study how AI systems can recognize what a person wants to accomplish and help them get there, even as their goals change.
+current_work: >-
+  I’m developing models that combine what they know about a person’s goals, habits, and expertise to predict what they might need in a new situation.
+  I’m also studying how agents can tell when following each request takes someone further from their goal.
+  When should a coding assistant stop patching errors and suggest rethinking the design?
+presentations:
+  - title: "Using simulated audience feedback to refine AI-generated video with CHIEF"
+    format: "Short talk and poster"
+    venue: "Workshop on Human-AI Co-Creativity, ICML 2026"

@@ -243,3 +243,21 @@
     }
   }
 }
+
+.research {
+  h2 {
+    margin: 1.4em 0 .6em;
+    padding-bottom: .3em;
+    border-bottom: 1px solid var(--global-border-color);
+  }
+
+  h3 {
+    margin: 0 0 .3em;
+    font-size: 1em;
+    line-height: 1.4;
+  }
+
+  article + article { margin-top: 1.2em; }
+  article p { margin: .15em 0; font-size: .9em; }
+  a { text-underline-offset: .15em; }
+}
