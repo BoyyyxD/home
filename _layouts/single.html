@@ -49,13 +49,15 @@ layout: default
       <section class="page__content" itemprop="text">
         {{ content }}
 
-        {% include /components/citations.html
-            citation=page.citation
-            paperurl=page.paperurl
-            pdfviewerurl=page.pdfviewerurl
-            slidesurl=page.slidesurl
-            bibtexurl=page.bibtexurl
-        %}         
+        {% unless page.show_paper_links == false %}
+          {% include /components/citations.html
+              citation=page.citation
+              paperurl=page.paperurl
+              pdfviewerurl=page.pdfviewerurl
+              slidesurl=page.slidesurl
+              bibtexurl=page.bibtexurl
+          %}
+        {% endunless %}
 
         {% if page.collection == 'publications' and page.paperurl %}
           {% include components/pdf-preview.html paperurl=page.paperurl title=page.title pdfviewerurl=page.pdfviewerurl %}

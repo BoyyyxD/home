@@ -1,13 +1,19 @@
 {% assign timeline = site.data.addiction_arxiv %}
 <section class="submission-timeline" aria-labelledby="arxiv-timeline">
-  <h2 id="arxiv-timeline">arXiv submission timeline</h2>
-  <p>{{ timeline.summary }}</p>
-  <ol class="submission-timeline__events" role="list">
-    {% for event in timeline.events %}
-      <li class="submission-timeline__event">
-        <p class="submission-timeline__date">{% if event.datetime %}<time datetime="{{ event.datetime }}">{{ event.date }}</time>{% else %}{{ event.date }}{% endif %}</p>
-        <p class="submission-timeline__description">{{ event.description }}</p>
-      </li>
-    {% endfor %}
-  </ol>
+  <h2 id="arxiv-timeline">A note on arXiv</h2>
+  <p>arXiv has been saying for a while that the sheer volume of submissions has been putting a strain on its volunteer
+    moderators. It seems to have affected us, too. We waited just over
+    three months for <a href="https://arxiv.org/abs/{{ page.arxiv_id }}">our arXiv link</a>.
+    If you’re curious, here’s how it played out.</p>
+  <details>
+    <summary>arXiv submission timeline</summary>
+    <ol class="submission-timeline__events" role="list">
+      {% for event in timeline.events %}
+        <li class="submission-timeline__event">
+          <p class="submission-timeline__date">{% if event.datetime %}<time datetime="{{ event.datetime }}">{{ event.date }}</time>{% else %}{{ event.date }}{% endif %}</p>
+          <p class="submission-timeline__description">{{ event.description }}</p>
+        </li>
+      {% endfor %}
+    </ol>
+  </details>
 </section>
