@@ -1,8 +1,7 @@
 # Author-provided submission history and support correspondence.
 # Later events use month-level dates reconstructed from the author’s account.
-updated: "2026-12-19"
-status: "Submitted"
-summary: "As of 19 December 2026, the arXiv submission status is “Submitted.” This timeline follows my submission history and correspondence with arXiv support."
+updated: "2026-12-22"
+status: "Available on arXiv"
 events:
   - date: "9 September 2026"
     datetime: "2026-09-09"
@@ -31,3 +30,6 @@ events:
   - date: "19 December 2026"
     datetime: "2026-12-19"
     description: "The submission status changed to “Submitted.”"
+  - date: "22 December 2026"
+    datetime: "2026-12-22"
+    description: "We received the public arXiv link for our paper."

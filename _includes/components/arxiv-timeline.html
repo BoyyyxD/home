@@ -1,7 +1,7 @@
 {% assign timeline = site.data.addiction_arxiv %}
 <section class="submission-timeline" aria-labelledby="arxiv-timeline">
   <h2 id="arxiv-timeline">arXiv submission timeline</h2>
-  <p>{{ timeline.summary }}</p>
+  <p>The preprint is now available on <a href="https://arxiv.org/abs/{{ page.arxiv_id }}">arXiv:{{ page.arxiv_id }}</a>.</p>
   <ol class="submission-timeline__events" role="list">
     {% for event in timeline.events %}
       <li class="submission-timeline__event">

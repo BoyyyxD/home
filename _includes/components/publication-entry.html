@@ -4,7 +4,9 @@
   <p>
     <em>{{ include.paper.status | default: include.paper.venue | escape }}</em>
     {% if include.paper.year %} · {{ include.paper.year }}{% endif %}
-    {% if include.paper.pdfviewerurl %}
+    {% if include.paper.arxiv_id %}
+      · <a href="https://arxiv.org/abs/{{ include.paper.arxiv_id }}">arXiv</a>
+    {% elsif include.paper.pdfviewerurl %}
       · <a href="{{ include.paper.pdfviewerurl | relative_url }}" aria-label="PDF of {{ include.paper.title | escape }}">PDF</a>
     {% endif %}
   </p>
