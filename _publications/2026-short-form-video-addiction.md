@@ -12,6 +12,7 @@ citation: 'Denis Savytski, Stefan Shakeri, Alexandr Volkov, Justin Vaziri, and Z
 arxiv_id: '2612.31594'
 paperurl: '/files/short-form-video-addiction.pdf'
 arxiv_timeline: true
+show_paper_links: false
 share: false
 ---
 

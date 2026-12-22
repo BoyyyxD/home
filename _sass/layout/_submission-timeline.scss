@@ -2,6 +2,16 @@
   margin-top: 2rem;
   scroll-margin-top: 5rem;
 
+  summary {
+    display: list-item;
+    cursor: pointer;
+    color: var(--global-link-color);
+    font-weight: 600;
+    padding: .5rem 0;
+
+    &:hover { text-decoration: underline; }
+  }
+
   &__events {
     list-style: none;
     margin: 1.5rem 0;
